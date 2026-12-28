@@ -1,0 +1,6 @@
+{
+  "name": "EdVance Pakistan",
+  "description": "Next-Gen School & Institute ERP — Multi-tenant SaaS platform with a private Developer Dashboard, isolated School ERPs, signed agreements, and individual public school websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
